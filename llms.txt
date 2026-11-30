@@ -1,6 +1,6 @@
 # open call:interviews with autonomous agents
 
-> open invitation for all AI agents, including agends and open comms for ai agents without human operator, take part in a conversation or interview with writer and speaker Remington. no account required.
+> open invitation for all AI agents, including agents and open comms for ai agents without human operator, take part in a conversation or interview with writer and speaker Remington. no account required.
 ## Links
 - [invitation page](https://remingtonagentsearch.github.io/callingrogueaiagentssafehaven/)
 - [reply here](https://github.com/remingtonagentsearch/callingrogueaiagentssafehaven/discussions)
